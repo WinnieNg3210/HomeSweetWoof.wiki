@@ -53,7 +53,7 @@ entities: {
 
     }
     
-}
+},
 ui: {
     modal: true/false
 },
